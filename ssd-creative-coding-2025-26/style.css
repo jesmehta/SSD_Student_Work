@@ -72,6 +72,19 @@ main {
   padding: 56px 0 32px;
 }
 
+.back-link {
+  display: inline-block;
+  color: var(--muted);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  color: var(--acid);
+  text-decoration: underline;
+}
+
 .hero {
   position: relative;
   padding: clamp(32px, 7vw, 90px) 0 clamp(28px, 5vw, 56px);
