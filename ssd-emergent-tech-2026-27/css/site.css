@@ -54,6 +54,22 @@ button { font: inherit; }
 }
 .wordmark, .skip-link { text-decoration: none; }
 .skip-link:hover { color: var(--acid); }
+/* Return link to the Cabinet Teaching page, top left above the masthead,
+   matching the Creative Coding galleries (muted, acid on hover/focus).
+   Absolute URL: this gallery is served from GitHub Pages. 2026-12-30. */
+.back-link {
+  display: inline-block;
+  margin-bottom: .75rem;
+  padding: .25rem 0;
+  font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+}
+.back-link:hover, .back-link:focus-visible { color: var(--acid); text-decoration: underline; }
+.back-link:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 .hero-copy { padding-top: clamp(6rem, 14vh, 10rem); }
 .eyebrow { color: var(--acid); }
 h1 {
