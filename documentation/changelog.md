@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-31 — Smaller images inside six Creative Coding sketches
+
+- 18 images, 34.8 MB down to 5.2 MB: Siah, Dhruvi, Aarya, Sharvani and Pushti
+  (2025-26), Navneet Krishnan (2024-25). One commit per sketch.
+- Dimensions are reduced, which is safe because these sketches set the drawn
+  size themselves (or, for Navneet, resize the image in code). Every image
+  keeps its proportions, transparency and filename; no sketch code changed.
+- Checked by running each sketch with old and new images at 1x, 2x and 3x
+  screen density, with time and randomness fixed: no visible difference.
+- Pushti's `black bg.jpg` was an AVIF file with a `.jpg` name; it is now a
+  real JPEG.
+- **Left alone on purpose:** Kamlesh's `guitar.png` (drawn at its natural
+  size, so resizing breaks the layout), Swayam Kadam's `sim.png` (the sketch
+  paints with its pixel colours) and Ishan's `texas02.png` (already about
+  right for its canvas).
+
 ## 2026-12-31 — Smaller Creative Coding gallery thumbnails
 
 - The 20 gallery thumbnails over 100 KB are now WebP (quality 85), with the
@@ -7,8 +23,7 @@
   desktop and 366×280 on a phone, so this stays sharp on high-density screens.
 - The PNGs they replace are removed (still in git history), and each gallery's
   `script.js` points at the new names. Smaller thumbnails stay PNG.
-- The sketches' own images are unchanged: some sketches draw them at their
-  original pixel size, so each needs testing first.
+- The sketches' own images were handled separately; see the entry above.
 - Cabinet lists these files by name: its pins and allowlists change with this.
 
 ## 2026-10-27 — Fixed the blank Prachi Khobragade page (Creative Coding 2024-25)
