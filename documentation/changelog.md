@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-31 — One shared, minified p5 for the Creative Coding galleries
+
+- Each gallery had its own full `p5.js` (5 MB) and `p5.sound.min.js`, all
+  identical. Now one copy of each lives in `shared/libs/`, and `p5.js` is the
+  official minified build of the same version, 1.11.13 (1 MB). All 46 sketch
+  pages load `../../shared/libs/...`.
+- Removed the unused `p5.min.js` (v0.7.1) from the 2024-25 gallery.
+- Checked by running all 46 sketches with the old and new library, including
+  clicks, drags and key presses: 44 match pixel for pixel. The other two draw a
+  live webcam feed and run without errors.
+- On Cabinet, `shared/` needs its own mount at `/teaching/shared/`.
+
 ## 2026-12-31 — Smaller images inside six Creative Coding sketches
 
 - 18 images, 34.8 MB down to 5.2 MB: Siah, Dhruvi, Aarya, Sharvani and Pushti

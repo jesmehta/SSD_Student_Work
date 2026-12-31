@@ -20,7 +20,7 @@ root landing page that links to them.
 ├── ssd-emergent-tech-2024-25/     — placeholder, not yet built
 ├── ssd-emergent-tech-2026-27/     — placeholder, not yet built
 │
-├── shared/                        — reserved for genuinely cross-gallery resources (currently empty)
+├── shared/                        — resources used by several galleries (p5.js, p5.sound)
 │
 └── documentation/                 — this folder
 ```
@@ -70,9 +70,8 @@ way once curated.
 
 Unchanged from before the move except for location. Each student folder is
 self-contained (`index.html`, `sketch.js`, `style.css`, assets) and loads the
-shared p5.js/p5.sound libraries via `../_shared/libs/`, which lives inside
-`ssd-creative-coding-2025-26/_shared/` (gallery-local, not the repo-root
-`shared/` — see that folder's README for why). The gallery's own
+shared p5.js/p5.sound libraries from the repo-root `shared/libs/` via
+`../../shared/libs/` (see `shared/README.md`). The gallery's own
 `index.html`/`script.js` renders the card grid from a data array in
 `script.js`; thumbnails are root-level PNG or WebP files inside the gallery
 folder (WebP when a PNG would be over about 100 KB).
@@ -80,8 +79,8 @@ folder (WebP when a PNG would be over about 100 KB).
 ## Creative Coding 2024-25 / 2023-24 internals
 
 Same structure and conventions as 2025-26 (self-contained student folders,
-gallery-local `_shared/libs/`, card grid driven by a `projects` array in
-`script.js`, root-level thumbnail PNGs) — copied from the 2025-26
+p5 from the repo-root `shared/libs/`, card grid driven by a `projects` array in
+`script.js`, root-level thumbnails) — copied from the 2025-26
 `index.html`/`style.css`/`script.js` template with only the hero copy and
 `projects` data changed. See `documentation/content/content-decisions.md`
 (2026-09-16 entry) for how the student roster and "which submission counts

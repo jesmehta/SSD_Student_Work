@@ -57,7 +57,8 @@ used to pick what made it into each gallery:
   referenced via `../_shared/libs/...` — regardless of whether a student's
   own export bundled a local copy or pointed at a CDN URL, both were
   rewritten to the shared local path so every sketch runs offline against
-  one consistent library version.
+  one consistent library version. (Since 2026-12-31 p5 and p5.sound are one
+  minified copy in the repo-root `shared/libs/`.)
 - **Thumbnails**: auto-captured by loading each sketch headlessly (Chrome
   via puppeteer-core) and screenshotting its `<canvas>` a couple of seconds
   after load, with a fake webcam device enabled for sketches using
