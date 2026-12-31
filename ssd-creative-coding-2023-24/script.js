@@ -12,7 +12,7 @@ const projects = [
     "folder": "Dhruv_Belekar_code",
     "student": "Dhruv Belekar",
     "project": "Code",
-    "thumb": "Dhruv_Belekar_code.png",
+    "thumb": "Dhruv_Belekar_code.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     "folder": "Scarlett_Dsouza",
     "student": "Scarlett Dsouza",
     "project": "Scarlett Dsouza",
-    "thumb": "Scarlett_Dsouza.png",
+    "thumb": "Scarlett_Dsouza.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -92,7 +92,7 @@ const projects = [
     "folder": "Tanay_Shetty",
     "student": "Tanay Shetty",
     "project": "Tanay Shetty",
-    "thumb": "Tanay_Shetty.png",
+    "thumb": "Tanay_Shetty.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -116,7 +116,7 @@ const projects = [
     "folder": "Vivan_gupta",
     "student": "Vivan.gupta",
     "project": "Vivan.gupta",
-    "thumb": "Vivan_gupta.png",
+    "thumb": "Vivan_gupta.webp",
     "instructions": "Explore the interactive sketch"
   }
 ];

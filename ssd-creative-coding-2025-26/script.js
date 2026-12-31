@@ -4,7 +4,7 @@ const projects = [
     "folder": "Parth",
     "student": "Parth",
     "project": "Aerodynamics Simulation",
-    "thumb": "Parth.png",
+    "thumb": "Parth.webp",
     "instructions": "Windtunnel for cars"
   },
   {
@@ -12,7 +12,7 @@ const projects = [
     "folder": "Aarya_TOSSBIN",
     "student": "Aarya",
     "project": "TOSSBIN",
-    "thumb": "Aarya.png",
+    "thumb": "Aarya.webp",
     "instructions": "Bounce trash into the bin"
   },
   {
@@ -20,7 +20,7 @@ const projects = [
     "folder": "Dhruvi_Assignment_2",
     "student": "Dhruvi",
     "project": "Coloring Book",
-    "thumb": "Dhruvi.png",
+    "thumb": "Dhruvi.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -28,7 +28,7 @@ const projects = [
     "folder": "Arnav",
     "student": "Arnav",
     "project": "Scared Particles",
-    "thumb": "Arnav.png",
+    "thumb": "Arnav.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -36,7 +36,7 @@ const projects = [
     "folder": "Deepika_Pest_Control",
     "student": "Deepika",
     "project": "Pest Control",
-    "thumb": "Deepika.png",
+    "thumb": "Deepika.webp",
     "instructions": "Click pests to catch them"
   },
   {
@@ -44,7 +44,7 @@ const projects = [
     "folder": "Harshdeep_YE_hai_JURRY_WALLA_copy",
     "student": "Harshdeep",
     "project": "Khalsa Fruit Center",
-    "thumb": "Harshdeep.png",
+    "thumb": "Harshdeep.webp",
     "instructions": "Let the camera judge you"
   },
   {
@@ -52,7 +52,7 @@ const projects = [
     "folder": "Ishan",
     "student": "Ishan",
     "project": "Aim Trainer",
-    "thumb": "Ishan.png",
+    "thumb": "Ishan.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     "folder": "Jiya_my_name_fliesss",
     "student": "Jiya",
     "project": "my name fliesss",
-    "thumb": "Jiya.png",
+    "thumb": "Jiya.webp",
     "instructions": "Make the letters fly"
   },
   {
@@ -68,7 +68,7 @@ const projects = [
     "folder": "Kamlesh_guitar_1_final_ver1",
     "student": "Kamlesh",
     "project": "Guitar",
-    "thumb": "Kamlesh.png",
+    "thumb": "Kamlesh.webp",
     "instructions": "Use mouse to strum guitar"
   },
   {
@@ -76,7 +76,7 @@ const projects = [
     "folder": "Pushti_DINOEATS",
     "student": "Pushti",
     "project": "DINOEATS",
-    "thumb": "Pushti_DinoEats.png",
+    "thumb": "Pushti_DinoEats.webp",
     "instructions": "Feed the dinosaur to survive"
   },
   {
@@ -84,7 +84,7 @@ const projects = [
     "folder": "Sharvani_assignment2.v7",
     "student": "Sharvani",
     "project": "Pong",
-    "thumb": "Sharvani.png",
+    "thumb": "Sharvani.webp",
     "instructions": "Explore the interactive sketch"
   },
   {
@@ -100,7 +100,7 @@ const projects = [
     "folder": "Siah_FINAL_GAME_NEON_JUICE_CENTER",
     "student": "Siah",
     "project": "FINAL GAME NEON JUICE CENTER",
-    "thumb": "Siah.png",
+    "thumb": "Siah.webp",
     "instructions": "Serve neon juice fast"
   }
 ];
