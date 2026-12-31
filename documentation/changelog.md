@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-31 — Smaller Creative Coding gallery thumbnails
+
+- The 20 gallery thumbnails over 100 KB are now WebP (quality 85), with the
+  shorter side at most 720px: 12 MB down to 1.1 MB. Cards are about 280×320 on
+  desktop and 366×280 on a phone, so this stays sharp on high-density screens.
+- The PNGs they replace are removed (still in git history), and each gallery's
+  `script.js` points at the new names. Smaller thumbnails stay PNG.
+- The sketches' own images are unchanged: some sketches draw them at their
+  original pixel size, so each needs testing first.
+- Cabinet lists these files by name: its pins and allowlists change with this.
+
 ## 2026-10-27 — Fixed the blank Prachi Khobragade page (Creative Coding 2024-25)
 
 - The sketch loaded `Kawaii Ringtones #6.mp3`. Browsers read `#6.mp3` as a

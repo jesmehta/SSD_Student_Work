@@ -74,7 +74,8 @@ shared p5.js/p5.sound libraries via `../_shared/libs/`, which lives inside
 `ssd-creative-coding-2025-26/_shared/` (gallery-local, not the repo-root
 `shared/` — see that folder's README for why). The gallery's own
 `index.html`/`script.js` renders the card grid from a data array in
-`script.js`; thumbnails are root-level PNGs inside the gallery folder.
+`script.js`; thumbnails are root-level PNG or WebP files inside the gallery
+folder (WebP when a PNG would be over about 100 KB).
 
 ## Creative Coding 2024-25 / 2023-24 internals
 
